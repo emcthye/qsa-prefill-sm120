@@ -1,0 +1,7 @@
+{"impl": "file:kernels/cute_dsl/B21a_qsa_nonfinite_values.py", "case": "large_keys_1e+08", "rows": 7616, "nonfinite_rows": 0, "pass": true}
+{"impl": "file:kernels/cute_dsl/B21a_qsa_nonfinite_values.py", "case": "large_keys_1e+12", "rows": 7616, "nonfinite_rows": 0, "pass": true}
+{"impl": "file:kernels/cute_dsl/B21a_qsa_nonfinite_values.py", "case": "nan_values", "rows": 7616, "selecting_rows": 188, "nonfinite_rows": 188, "other_rows_nonfinite": 0, "other_rows_within_limits": true, "pass": true}
+{"impl": "file:kernels/cute_dsl/B21a_qsa_nonfinite_values.py", "case": "nan_repeat", "same_bits": true, "pass": true}
+{"impl": "file:kernels/cute_dsl/B21a_qsa_nonfinite_values.py", "case": "inf_values", "rows": 7616, "selecting_rows": 188, "nonfinite_rows": 188, "other_rows_nonfinite": 0, "other_rows_within_limits": true, "pass": true}
+{"impl": "file:kernels/cute_dsl/B21a_qsa_nonfinite_values.py", "case": "neg_inf_values", "rows": 7616, "selecting_rows": 188, "nonfinite_rows": 188, "other_rows_nonfinite": 0, "other_rows_within_limits": true, "pass": true}
+{"impl": "file:kernels/cute_dsl/B21a_qsa_nonfinite_values.py", "case": "nan_two_req", "rows": 1000, "selecting_rows": 49, "nonfinite_rows": 49, "other_rows_nonfinite": 0, "other_rows_within_limits": true, "pass": true}

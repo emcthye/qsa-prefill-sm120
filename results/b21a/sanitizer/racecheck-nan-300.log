@@ -1,0 +1,3 @@
+========= COMPUTE-SANITIZER
+NaN call ran, right rows: True 20
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)

@@ -1,0 +1,34 @@
+{"impl": "file:kernels/cute_dsl/B21a_qsa_nonfinite_values.py", "seed_base": 606601394, "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition"}
+{"case": "source", "pass": true, "fail": [], "review": ["1483: call getattr", "1483: call getattr", "1488: call getattr", "1488: call getattr", "5678: call self._prof_buf.data_ptr", "5600: call gate.data_ptr"]}
+{"case": "fresh_d0k", "pass": true, "rel_l2": 0.00239, "atol_needed": 0.00123, "cold_us": 1055.7, "hard_floor_us": 512.5, "below_group16_floor": false}
+{"case": "fp64_d0k", "pass": true, "rel_l2": 0.002895, "ref32_rel_l2": 0.001657}
+{"case": "seeds_d0k", "pass": true, "extra_seeds": 7, "worst_rel_l2": 0.0024}
+{"case": "fresh_d23k", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.0002, "cold_us": 2475.0, "hard_floor_us": 592.1, "below_group16_floor": false}
+{"case": "fp64_d23k", "pass": true, "rel_l2": 0.002939, "ref32_rel_l2": 0.001664}
+{"case": "seeds_d23k", "pass": true, "extra_seeds": 7, "worst_rel_l2": 0.00262}
+{"case": "fresh_d46k", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.00022, "cold_us": 2784.3, "hard_floor_us": 592.1, "below_group16_floor": false}
+{"case": "fp64_d46k", "pass": true, "rel_l2": 0.002926, "ref32_rel_l2": 0.001659}
+{"case": "seeds_d46k", "pass": true, "extra_seeds": 7, "worst_rel_l2": 0.00262}
+{"case": "fresh_d69k", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.0002, "cold_us": 2659.1, "hard_floor_us": 592.1, "below_group16_floor": false}
+{"case": "fp64_d69k", "pass": true, "rel_l2": 0.002936, "ref32_rel_l2": 0.00166}
+{"case": "seeds_d69k", "pass": true, "extra_seeds": 7, "worst_rel_l2": 0.00262}
+{"case": "fresh_d91k", "pass": true, "rel_l2": 0.00262, "atol_needed": 0.00022, "cold_us": 2403.8, "hard_floor_us": 592.1, "below_group16_floor": false}
+{"case": "fp64_d91k", "pass": true, "rel_l2": 0.002937, "ref32_rel_l2": 0.001662}
+{"case": "seeds_d91k", "pass": true, "extra_seeds": 7, "worst_rel_l2": 0.00263}
+{"case": "fresh_d114k", "pass": true, "rel_l2": 0.00262, "atol_needed": 0.0002, "cold_us": 3060.7, "hard_floor_us": 592.1, "below_group16_floor": false}
+{"case": "fp64_d114k", "pass": true, "rel_l2": 0.002942, "ref32_rel_l2": 0.001659}
+{"case": "seeds_d114k", "pass": true, "extra_seeds": 7, "worst_rel_l2": 0.00262}
+{"case": "sel_random", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.0002}
+{"case": "sel_disjoint", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.0002}
+{"case": "sel_shared", "pass": true, "rel_l2": 0.00262, "atol_needed": 0.00019}
+{"case": "val_q_zero", "pass": true, "rel_l2": 6e-05, "atol_needed": 0.0}
+{"case": "val_q_x32", "pass": true, "rel_l2": 0.00044, "atol_needed": 0.00225}
+{"case": "val_k_outlier", "pass": true, "rel_l2": 0.00017, "atol_needed": 0.00095}
+{"case": "val_v_x64", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.00021}
+{"case": "val_gate_pm20", "pass": true, "rel_l2": 0.00242, "atol_needed": 0.00026}
+{"case": "inplace_new_values", "pass": true, "refills": 3, "worst_rel_l2": 0.00262}
+{"case": "aba", "pass": true, "rel_l2": 0.00261}
+{"case": "big_kv", "pass": true, "rel_l2": 0.00262, "atol_needed": 0.0002, "kv_elements": 2218196992, "pages": 1991}
+{"case": "pad_fresh", "pass": true, "padding_rows_zero": true, "rel_l2": 0.00261}
+{"case": "kernels", "pass": true, "foreign_share": 0.0, "kernels": {"kernel_cutlass_kernel_B21a_qsa_nonfinite_values_GroupedAttention_object_at__tens": 2782.8, "kernel_cutlass_kernel_B21a_qsa_nonfinite_values_UnionPrep_object_at__tensorptri3": 25.3, "kernel_cutlass_kernel_B21a_qsa_nonfinite_values_OrderPerm_object_at__tensorptri3": 14.8, "kernel_cutlass_kernel_B21a_qsa_nonfinite_values_RecomputeRows_object_at__tensorp": 1.7}}
+{"impl": "file:kernels/cute_dsl/B21a_qsa_nonfinite_values.py", "seed_base": 606601394, "ALL_PASS": true}

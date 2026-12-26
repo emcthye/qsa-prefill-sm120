@@ -18,6 +18,8 @@ Every timing in `results/final-bench/` and `results/e2e/` was measured on this s
 
 **Two environments.** The FlashInfer in the vLLM image is older than FlashInfer's support for this call on this GPU, so the FlashInfer rows use a newer build in a second environment, `.venv-fi`. B20p was timed in both. The two averages, 2,420.8 µs and 2,419.2 µs, differ by less than 0.1%.
 
+**Python packages.** `bench-packages.txt` lists the packages of the vLLM image with their versions. One package that the benchmarks don't use is left out of the list.
+
 **Root access.** The driver lets only an administrator read the GPU's performance counters and lock its clock. `tools/ncu.sh` and `tools/clocks.sh` therefore call `sudo`.
 
 **Older measurements.** The rates in `results/microbench/` were measured with driver 595.112.07. A repeat with the driver above gave the same peak rates within 0.2%. `results/README.md` says when each set of results was taken.

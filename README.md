@@ -4,6 +4,8 @@ This repo holds a GPU kernel for the sparse attention step of Qwen4-35B-A3B whil
 
 It is also 2.27× faster than vLLM's kernel at the best settings found for this card, and 2.05× faster than the fastest existing kernel measured, which is in an open vLLM pull request.
 
+**Use B21a if you want to run the kernel.** The numbers on this page are for B20p, the version that was benchmarked. B21a is B20p with two problems fixed: a NaN in the cached values could spread to other rows, and extremely large keys gave NaN. It takes 0.8% longer, and the section [Limits](#limits) has the details.
+
 ## What The Kernel Computes
 
 Ten of the model's 40 layers use query-selected sparse attention. Each token of the prompt attends to at most 2,051 earlier tokens, however long the prompt is: 512 selected blocks of 4 tokens, plus up to 3 of the newest tokens. One call handles 7,616 prompt tokens with 16 query heads, 2 key-value heads and a head size of 256, all in BF16. In vLLM this is the function `qsa_sparse_paged_attention`.
@@ -46,7 +48,9 @@ The limits below are this project's own choice. The output must be within 1% of 
 - **In the server:** on six calls taken from a running server, B20p's error against the fp32 reference is 0.00099 to 0.00143. vLLM's own kernel has 0.00093 to 0.00135 on the same calls.
 - **Answers:** on 200 LongBench-v2 questions the model scores 41.5% with B19w, the version just before the final one, and 40.0% with vLLM's default. The margin of error is ±6.8 points, so the two cannot be told apart. B20p gives the same output as B19w, bit for bit, when a call has no padding rows.
 
-The records are in [`results/correctness/`](results/correctness/).
+- **B21a:** it passes the same 20 test cases and the audit, and the four compute-sanitizer tools find no errors in it. `bench/qsa_nonfinite.py` tests the two problems it fixes. B21a passes that test, and B20p fails it.
+
+The records are in [`results/correctness/`](results/correctness/), and those of B21a in [`results/b21a/`](results/b21a/).
 
 ## Server Runs
 
@@ -84,6 +88,8 @@ Times are averages over the six positions. The kernels named in the first column
 | B18i | 2,418 | Fewer instructions in the main loop, and the next group starts while the last one finishes |
 | B20p | 2,421 | Correct for very large caches and for padding rows. This step was not meant to be faster |
 
+B21a came after the final benchmark, so it isn't in the table. Timed side by side with B20p in a later session, it takes 2,436.5 µs on average against 2,417.9 µs.
+
 `results/steps/` has the timing of every attempt, including the ones that were rejected and an earlier design (A0 to A2) that kept the reads separate and was stopped at 6,601 µs.
 
 ## Reproduce
@@ -114,12 +120,14 @@ Run these from the top folder of the repo, after `. env/activate.sh`.
 
 | What | Command | Time |
 |---|---|---|
-| Correctness test | `pytest tests` | 30 seconds |
+| Correctness test | `pytest tests` | About 70 seconds |
 | One kernel at one position | `bench/run.sh 0 quick python bench/qsa_final.py --impl "stock file:kernels/cute_dsl/B20p_qsa_padding_rows.py" --samples d69k` | 15 seconds |
 | Settings sweep | `scripts/final_bench_qsa.sh 0 tune out/final-bench` | About 15 minutes |
 | Final benchmark, after the sweep | `TUNED_PR=16,1,4 TUNED_B12X=2 scripts/final_bench_qsa.sh 0 final out/final-bench` | About 15 minutes |
 | Audit with fresh inputs | `bench/run.sh 0 audit python bench/qsa_audit.py file:kernels/cute_dsl/B20p_qsa_padding_rows.py` | 40 seconds |
+| NaN values and very large keys | `python bench/qsa_nonfinite.py file:kernels/cute_dsl/B21a_qsa_nonfinite_values.py` | 15 seconds |
 | Race checker and its controls | `tools/racecheck.sh 0` | 5 minutes |
+| The four sanitizer tools on B21a | `tools/sanitize_b21a.sh 0` | 4 minutes |
 | Card limits | `microbench/run.sh 0` | 40 seconds |
 | Server runs, 4 kernels × 3 runs | `bench/trace/fetch_longbench.sh && MODEL_DIR=<checkpoint> scripts/server_runs.sh 0` | About 3 hours 15 minutes |
 | Answer test | `MODEL_DIR=<checkpoint> bench/e2e/correctness/run.sh 0` | |
@@ -129,7 +137,7 @@ The first argument of the benchmark scripts is the GPU number. They stop if anot
 ### What To Expect
 
 - **Time per call:** the table under "Result". On the machine used here, two rounds in opposite order agreed within 0.12% in all but one case, which differed by 0.67%.
-- **Tests:** every B20p case passes, and both kernels with a deliberate bug are caught.
+- **Tests:** every B20p and B21a case passes, B20p fails the test for NaN values and very large keys, and both kernels with a deliberate bug are caught.
 - **Other machines:** a different driver or clock changes the times. The ratios between kernels are the better thing to compare.
 
 ### Raw Data
@@ -141,12 +149,16 @@ The first argument of the benchmark scripts is the GPU number. They stop if anot
 - The kernel was tested on one GPU model, one attention shape and BF16 only.
 - It handles prompt tokens only. While the model writes its answer, vLLM's own kernel still runs.
 - The block selections in the kernel benchmark come from two prompts of one dataset, LongBench-v2. At each of the six positions, the benchmark uses the model layer with the middle amount of overlap. Prompts whose neighbouring tokens select very different blocks would gain less.
+- **B20p needs finite values and keys that are not extremely large.** B21a fixes both:
+  - **NaN or infinite values:** the 16 rows of a group share their reads. In B20p, if one row selects a value that is NaN or infinite, other rows of its group can become NaN too. vLLM's kernel keeps it to the rows that select it, and so does B21a. It looks for bad rows after the main work and computes them again from their own tokens only.
+  - **Very large keys:** in a test with keys around 10⁸, B20p's output contained NaN, and with keys around 10⁷ it did not. B21a had none with keys around 10⁸ and 10¹². vLLM's kernel had none with keys around 10⁸.
+  - **What it costs:** B21a takes 0.8% longer on normal calls. A call that does contain a NaN is much slower, 20 to 24 ms instead of about 3 ms in a test at 69K tokens, even if only a few rows are affected.
 
 ## Layout
 
 | Folder | Contents |
 |---|---|
-| `kernels/cute_dsl/` | The final kernel, B20p, and the five earlier versions in the table above |
+| `kernels/cute_dsl/` | B21a, which is the version to use, B20p, which is the version that was benchmarked, and the five earlier versions in the table above |
 | `baselines/` | The kernel file of vLLM PR 75862, unchanged |
 | `bench/` | Benchmark, correctness checks, recorded inputs, and the server test in `bench/e2e/` |
 | `microbench/` | Programs that measure the card's limits |
