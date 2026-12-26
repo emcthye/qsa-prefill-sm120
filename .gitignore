@@ -1,0 +1,16 @@
+.venv
+.venv-fi
+.cache/
+build/
+out/
+/profiles/
+__pycache__/
+.pytest_cache/
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+._*
+results/e2e/*/server.log
+.DS_Store
+data/longbench-v2/
+data/e2e/

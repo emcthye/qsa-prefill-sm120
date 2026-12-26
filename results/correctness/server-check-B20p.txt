@@ -1,0 +1,6 @@
+QSA check 0 (resident): n=7408 positions 0-125999 requests 2 rows 256 | candidate vs fp32 {'rel_l2': 0.00143, 'max_abs': 0.03125} | vLLM vs fp32 {'rel_l2': 0.00135, 'max_abs': 0.03125} | candidate == vLLM bitwise 0.8566
+QSA check 1 (resident): n=7616 positions 21760-29375 requests 1 rows 256 | candidate vs fp32 {'rel_l2': 0.00123, 'max_abs': 0.00781} | vLLM vs fp32 {'rel_l2': 0.0011, 'max_abs': 0.00781} | candidate == vLLM bitwise 0.8861
+QSA check 2 (resident): n=7616 positions 47872-55487 requests 1 rows 256 | candidate vs fp32 {'rel_l2': 0.00125, 'max_abs': 0.00781} | vLLM vs fp32 {'rel_l2': 0.00116, 'max_abs': 0.00781} | candidate == vLLM bitwise 0.8942
+QSA check 3 (resident): n=7616 positions 73984-81599 requests 1 rows 256 | candidate vs fp32 {'rel_l2': 0.00107, 'max_abs': 0.01562} | vLLM vs fp32 {'rel_l2': 0.00098, 'max_abs': 0.01562} | candidate == vLLM bitwise 0.9157
+QSA check 4 (resident): n=7616 positions 100096-107711 requests 1 rows 256 | candidate vs fp32 {'rel_l2': 0.00102, 'max_abs': 0.00781} | vLLM vs fp32 {'rel_l2': 0.00095, 'max_abs': 0.00781} | candidate == vLLM bitwise 0.9302
+QSA check 5 (resident): n=7616 positions 0-7615 requests 1 rows 256 | candidate vs fp32 {'rel_l2': 0.00099, 'max_abs': 0.00781} | vLLM vs fp32 {'rel_l2': 0.00093, 'max_abs': 0.00781} | candidate == vLLM bitwise 0.9400

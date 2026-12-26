@@ -1,0 +1,8 @@
+{"run": "stock/r1.jsonl", "items": 200, "correct": 80, "accuracy": 0.4, "ci95": 0.0679, "no_answer": 40}
+{"run": "B19w/r1.jsonl", "items": 200, "correct": 83, "accuracy": 0.415, "ci95": 0.0683, "no_answer": 46}
+{"run": "tuned/r1.jsonl", "items": 200, "correct": 85, "accuracy": 0.425, "ci95": 0.0685, "no_answer": 39}
+{"pair": "B19w vs stock", "items": 200, "identical_tokens": 123, "first_token_same": 181, "split_token_median": 6, "first_token_top20_abs_dlogprob_median": 0.57996, "first_token_top20_abs_dlogprob_max": 6.49921, "same_answer": 178, "only_a_correct": 9, "only_b_correct": 6}
+{"pair": "tuned vs stock", "items": 200, "identical_tokens": 124, "first_token_same": 188, "split_token_median": 6, "first_token_top20_abs_dlogprob_median": 0.57812, "first_token_top20_abs_dlogprob_max": 5.6526, "same_answer": 177, "only_a_correct": 9, "only_b_correct": 4}
+{"pair": "stock r1 vs r2 (same server)", "items": 40, "identical_tokens": 27, "first_token_same": 37, "split_token_median": 5, "first_token_top20_abs_dlogprob_median": 0.62575, "first_token_top20_abs_dlogprob_max": 4.37118, "same_answer": 36, "only_a_correct": 1, "only_b_correct": 0}
+{"pair": "B19w r1 vs r2 (same server)", "items": 40, "identical_tokens": 30, "first_token_same": 39, "split_token_median": 28, "first_token_top20_abs_dlogprob_median": 0.09223, "first_token_top20_abs_dlogprob_max": 2.55904, "same_answer": 39, "only_a_correct": 1, "only_b_correct": 0}
+{"pair": "tuned r1 vs r2 (same server)", "items": 40, "identical_tokens": 25, "first_token_same": 36, "split_token_median": 5, "first_token_top20_abs_dlogprob_median": 0.41422, "first_token_top20_abs_dlogprob_max": 4.38725, "same_answer": 35, "only_a_correct": 3, "only_b_correct": 1}

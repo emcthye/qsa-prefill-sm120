@@ -1,0 +1,79 @@
+{
+  "id": "qwen4_qsa_prefill",
+  "status": "trace_reference",
+  "dtype": "bf16",
+  "dtype_compute": "BF16 Q/K/V, fp32 scores and online softmax, fp32 accumulation; o rounded to bf16, then multiplied by sigmoid(output_gate) in fp32 and rounded to bf16",
+  "input_dtypes": {
+    "q": "bf16",
+    "kv": "bf16",
+    "indices": "int32",
+    "positions": "int64",
+    "block_table": "int32",
+    "token_to_req": "int32",
+    "output_gate": "bf16"
+  },
+  "output_dtypes": {
+    "out": "bf16"
+  },
+  "origin": {
+    "framework": "vLLM 0.1.dev26393+gf247de72b, Qwen4-35B-A3B QSA sparse attention layers (10 of 40), in the 61-user setup (TP1, one RTX PRO 6000 Blackwell Server Edition, 61 users at 128K context, chunked prefill, max-num-batched-tokens 8192, HiSparse)",
+    "symbol": "vllm.models.qwen4_exp.nvidia.ops.qsa.qsa_sparse_paged_attention (use_prefill_config=True, positions + compress_ratio=4), prompt-chunk rows",
+    "module": "Triton _qsa_sparse_paged_gqa_splitk_kernel + _qsa_merge_splitk_kernel"
+  },
+  "phase": "prefill",
+  "selection_source": "QSA indexer top-512 block selections recorded from vLLM in the 61-user setup serving LongBench prompts of 126K tokens (bench/study/qsa_overlap plugin, 340 tables); samples chosen by bench/trace/select_qsa_samples.py: per depth, the layer with the median 16-query union",
+  "benchmark_contract": {
+    "correctness_min_cases": 3,
+    "correctness_tolerances": {
+      "output": {
+        "atol": 0.01,
+        "rtol": 0.02,
+        "max_rel_l2": 0.01
+      }
+    }
+  },
+  "shapes": {
+    "0": {
+      "description": "7616-row prompt chunk at positions 0-7615 (layer 9); staged cache 14.9 MiB, distinct rows touched 14.9 MiB; union of 16 neighbouring queries' blocks = 1.484x of 512; floor today's design 3896.9 us (L2 reads), grouped 16-query design 877.8 us",
+      "production_performance": {
+        "performance_us": 7643.6,
+        "source": "vLLM in the 61-user setup prompt-chunk call (ops.qsa.qsa_sparse_paged_attention, use_prefill_config=True, staged HiSparse cache + block table): Triton _qsa_sparse_paged_gqa_splitk_kernel at vLLM's sm_120 config block_n 64, 2 splits, 2 warps + _qsa_merge_splitk_kernel; bench/qsa_bench.py --impl stock, SM clock locked 2250 MHz, CUDA graph, L2 flushed before each of 30 replays, median (rel L2 vs reference 0.0023-0.0026)"
+      }
+    },
+    "1": {
+      "description": "7616-row prompt chunk at positions 22848-30463 (layer 8); staged cache 59.5 MiB, distinct rows touched 59.3 MiB; union of 16 neighbouring queries' blocks = 4.058x of 512; floor today's design 4502.4 us (L2 reads), grouped 16-query design 2400.9 us",
+      "production_performance": {
+        "performance_us": 8775.6,
+        "source": "vLLM in the 61-user setup prompt-chunk call (ops.qsa.qsa_sparse_paged_attention, use_prefill_config=True, staged HiSparse cache + block table): Triton _qsa_sparse_paged_gqa_splitk_kernel at vLLM's sm_120 config block_n 64, 2 splits, 2 warps + _qsa_merge_splitk_kernel; bench/qsa_bench.py --impl stock, SM clock locked 2250 MHz, CUDA graph, L2 flushed before each of 30 replays, median (rel L2 vs reference 0.0023-0.0026)"
+      }
+    },
+    "2": {
+      "description": "7616-row prompt chunk at positions 45696-53311 (layer 9); staged cache 104.1 MiB, distinct rows touched 102.0 MiB; union of 16 neighbouring queries' blocks = 4.546x of 512; floor today's design 4502.4 us (L2 reads), grouped 16-query design 2690.1 us",
+      "production_performance": {
+        "performance_us": 8796.5,
+        "source": "vLLM in the 61-user setup prompt-chunk call (ops.qsa.qsa_sparse_paged_attention, use_prefill_config=True, staged HiSparse cache + block table): Triton _qsa_sparse_paged_gqa_splitk_kernel at vLLM's sm_120 config block_n 64, 2 splits, 2 warps + _qsa_merge_splitk_kernel; bench/qsa_bench.py --impl stock, SM clock locked 2250 MHz, CUDA graph, L2 flushed before each of 30 replays, median (rel L2 vs reference 0.0023-0.0026)"
+      }
+    },
+    "3": {
+      "description": "7616-row prompt chunk at positions 68544-76159 (layer 9); staged cache 148.8 MiB, distinct rows touched 138.6 MiB; union of 16 neighbouring queries' blocks = 4.374x of 512; floor today's design 4502.4 us (L2 reads), grouped 16-query design 2588.3 us",
+      "production_performance": {
+        "performance_us": 8795.8,
+        "source": "vLLM in the 61-user setup prompt-chunk call (ops.qsa.qsa_sparse_paged_attention, use_prefill_config=True, staged HiSparse cache + block table): Triton _qsa_sparse_paged_gqa_splitk_kernel at vLLM's sm_120 config block_n 64, 2 splits, 2 warps + _qsa_merge_splitk_kernel; bench/qsa_bench.py --impl stock, SM clock locked 2250 MHz, CUDA graph, L2 flushed before each of 30 replays, median (rel L2 vs reference 0.0023-0.0026)"
+      }
+    },
+    "4": {
+      "description": "7616-row prompt chunk at positions 91392-99007 (layer 4); staged cache 193.4 MiB, distinct rows touched 145.4 MiB; union of 16 neighbouring queries' blocks = 3.885x of 512; floor today's design 4502.4 us (L2 reads), grouped 16-query design 2298.7 us",
+      "production_performance": {
+        "performance_us": 8831.3,
+        "source": "vLLM in the 61-user setup prompt-chunk call (ops.qsa.qsa_sparse_paged_attention, use_prefill_config=True, staged HiSparse cache + block table): Triton _qsa_sparse_paged_gqa_splitk_kernel at vLLM's sm_120 config block_n 64, 2 splits, 2 warps + _qsa_merge_splitk_kernel; bench/qsa_bench.py --impl stock, SM clock locked 2250 MHz, CUDA graph, L2 flushed before each of 30 replays, median (rel L2 vs reference 0.0023-0.0026)"
+      }
+    },
+    "5": {
+      "description": "7616-row prompt chunk at positions 114240-121855 (layer 9); staged cache 238.0 MiB, distinct rows touched 157.4 MiB; union of 16 neighbouring queries' blocks = 4.876x of 512; floor today's design 4502.4 us (L2 reads), grouped 16-query design 2884.8 us",
+      "production_performance": {
+        "performance_us": 8810.5,
+        "source": "vLLM in the 61-user setup prompt-chunk call (ops.qsa.qsa_sparse_paged_attention, use_prefill_config=True, staged HiSparse cache + block table): Triton _qsa_sparse_paged_gqa_splitk_kernel at vLLM's sm_120 config block_n 64, 2 splits, 2 warps + _qsa_merge_splitk_kernel; bench/qsa_bench.py --impl stock, SM clock locked 2250 MHz, CUDA graph, L2 flushed before each of 30 replays, median (rel L2 vs reference 0.0023-0.0026)"
+      }
+    }
+  }
+}

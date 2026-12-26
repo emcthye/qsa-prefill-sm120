@@ -1,0 +1,17 @@
+{"case": "n_1", "pass": false, "rel_l2": 0.05306, "atol_needed": 0.01054}
+{"case": "n_2", "pass": false, "rel_l2": 0.04655, "atol_needed": 0.01054}
+{"case": "n_7", "pass": false, "rel_l2": 0.07671, "atol_needed": 0.0476}
+{"case": "n_127", "pass": false, "rel_l2": 0.04714, "atol_needed": 0.0476}
+{"case": "n_128", "pass": false, "rel_l2": 0.04704, "atol_needed": 0.0476}
+{"case": "n_129", "pass": false, "rel_l2": 0.04702, "atol_needed": 0.0476}
+{"case": "n_1000", "pass": false, "rel_l2": 0.04578, "atol_needed": 0.04919}
+{"case": "n_4097", "pass": false, "rel_l2": 0.04455, "atol_needed": 0.08626}
+{"case": "n_7616", "pass": false, "rel_l2": 0.04436, "atol_needed": 0.08626}
+{"case": "pos0_1", "pass": true, "rel_l2": 0.0, "atol_needed": 0.0}
+{"case": "pos0_7", "pass": false, "rel_l2": 0.78292, "atol_needed": 2.64141}
+{"case": "pos0_129", "pass": false, "rel_l2": 0.60894, "atol_needed": 2.64141}
+{"case": "pos0_1000", "pass": false, "rel_l2": 0.49317, "atol_needed": 2.64141}
+{"case": "two_req_8192", "pass": false, "rel_l2": 0.39518, "atol_needed": 2.64141}
+{"case": "permuted_pages", "pass": false, "rel_l2": 0.04436, "atol_needed": 0.08626}
+{"case": "q_x8", "pass": false, "rel_l2": 0.05261, "atol_needed": 3.35516}
+{"case": "deterministic", "pass": true}

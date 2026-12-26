@@ -1,0 +1,12 @@
+Sparse attention calls and rows per path, as the plugin last logged them in each run with a kernel file or the tuned
+setting (vLLM's default runs do not load the plugin). staged and resident hold the prompt rows; physical is decoding.
+
+final-b20p-r1: {'physical_calls': 8990, 'physical_decode_rows': 0, 'physical_rows': 299740, 'resident_calls': 2000, 'resident_decode_rows': 5200, 'resident_rows': 14515030, 'staged_calls': 8480, 'staged_decode_rows': 0, 'staged_rows': 64355230}
+final-b20p-r2: {'physical_calls': 8980, 'physical_decode_rows': 0, 'physical_rows': 298730, 'resident_calls': 2000, 'resident_decode_rows': 5200, 'resident_rows': 14515030, 'staged_calls': 8470, 'staged_decode_rows': 0, 'staged_rows': 64355230}
+final-b20p-r3: {'physical_calls': 8990, 'physical_decode_rows': 0, 'physical_rows': 299600, 'resident_calls': 2000, 'resident_decode_rows': 5200, 'resident_rows': 14515030, 'staged_calls': 8480, 'staged_decode_rows': 0, 'staged_rows': 64355230}
+final-pr75862-r1: {'physical_calls': 8990, 'physical_decode_rows': 0, 'physical_rows': 299670, 'resident_calls': 2000, 'resident_decode_rows': 5200, 'resident_rows': 14515030, 'staged_calls': 8480, 'staged_decode_rows': 0, 'staged_rows': 64355230}
+final-pr75862-r2: {'physical_calls': 8990, 'physical_decode_rows': 0, 'physical_rows': 299520, 'resident_calls': 2000, 'resident_decode_rows': 5200, 'resident_rows': 14515030, 'staged_calls': 8480, 'staged_decode_rows': 0, 'staged_rows': 64355230}
+final-pr75862-r3: {'physical_calls': 8990, 'physical_decode_rows': 0, 'physical_rows': 299600, 'resident_calls': 2000, 'resident_decode_rows': 5200, 'resident_rows': 14515030, 'staged_calls': 8480, 'staged_decode_rows': 0, 'staged_rows': 64355230}
+final-tuned-r1: {'physical_calls': 8990, 'physical_decode_rows': 0, 'physical_rows': 299670, 'resident_calls': 2000, 'resident_decode_rows': 5200, 'resident_rows': 14515030, 'staged_calls': 8480, 'staged_decode_rows': 0, 'staged_rows': 64355230}
+final-tuned-r2: {'physical_calls': 8980, 'physical_decode_rows': 0, 'physical_rows': 298810, 'resident_calls': 2000, 'resident_decode_rows': 5200, 'resident_rows': 14515030, 'staged_calls': 8470, 'staged_decode_rows': 0, 'staged_rows': 64355230}
+final-tuned-r3: {'physical_calls': 8980, 'physical_decode_rows': 0, 'physical_rows': 298990, 'resident_calls': 2000, 'resident_decode_rows': 5200, 'resident_rows': 14515030, 'staged_calls': 8470, 'staged_decode_rows': 0, 'staged_rows': 64355230}

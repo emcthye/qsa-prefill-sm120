@@ -1,0 +1,6 @@
+report,kernel,time,"tensor-core rate, % of peak","L2, % of peak","DRAM read rate, % of peak",DRAM read
+B0_d69k,UnionPrep,0.253728 ms,0.000000 %,4.282774 %,3.998040 %,16.187648 Mbyte
+B0_d69k,GroupedAttention,4.979552 ms,52.069109 %,25.056350 %,3.807169 %,302.584832 Mbyte
+B20p_d69k,UnionPrep,0.023744 ms,0.000000 %,15.426372 %,41.585600 %,15.715072 Mbyte
+B20p_d69k,OrderPerm,0.019808 ms,0.000000 %,6.028766 %,27.292154 %,8.598784 Mbyte
+B20p_d69k,GroupedAttention,2.779392 ms,61.130468 %,39.197144 %,6.829483 %,302.963200 Mbyte

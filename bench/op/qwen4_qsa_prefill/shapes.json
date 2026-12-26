@@ -1,0 +1,8 @@
+{
+  "0": {"init_kwargs": null, "input_kwargs": {"sample": "d0k", "seed": 0}},
+  "1": {"init_kwargs": null, "input_kwargs": {"sample": "d23k", "seed": 1}},
+  "2": {"init_kwargs": null, "input_kwargs": {"sample": "d46k", "seed": 2}},
+  "3": {"init_kwargs": null, "input_kwargs": {"sample": "d69k", "seed": 3}},
+  "4": {"init_kwargs": null, "input_kwargs": {"sample": "d91k", "seed": 4}},
+  "5": {"init_kwargs": null, "input_kwargs": {"sample": "d114k", "seed": 5}}
+}

@@ -1,0 +1,19 @@
+{"case": "n_1", "pass": true, "rel_l2": 0.00266, "atol_needed": 0.0001}
+{"case": "n_2", "pass": true, "rel_l2": 0.0027, "atol_needed": 0.0001}
+{"case": "n_7", "pass": true, "rel_l2": 0.00271, "atol_needed": 0.00013}
+{"case": "n_127", "pass": true, "rel_l2": 0.00263, "atol_needed": 0.00016}
+{"case": "n_128", "pass": true, "rel_l2": 0.00263, "atol_needed": 0.00016}
+{"case": "n_129", "pass": true, "rel_l2": 0.00263, "atol_needed": 0.00016}
+{"case": "n_1000", "pass": true, "rel_l2": 0.00262, "atol_needed": 0.00017}
+{"case": "n_4097", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.0002}
+{"case": "n_7616", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.0002}
+{"case": "pos0_1", "pass": true, "rel_l2": 0.0, "atol_needed": 0.0}
+{"case": "pos0_7", "pass": true, "rel_l2": 0.00141, "atol_needed": 0.00129}
+{"case": "pos0_129", "pass": true, "rel_l2": 0.00204, "atol_needed": 0.00129}
+{"case": "pos0_1000", "pass": true, "rel_l2": 0.00222, "atol_needed": 0.00129}
+{"case": "two_req_8192", "pass": true, "rel_l2": 0.00237, "atol_needed": 0.00129}
+{"case": "permuted_pages", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.0002}
+{"case": "q_x8", "pass": true, "rel_l2": 0.0009, "atol_needed": 0.00272}
+{"case": "deterministic", "pass": true}
+{"case": "graph_new_sel", "pass": true, "rel_l2": 0.00261}
+{"impl": "file:kernels/cute_dsl/B19w_qsa_64bit_kv_addressing.py", "ALL_PASS": true}

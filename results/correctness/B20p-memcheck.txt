@@ -1,0 +1,4 @@
+========= COMPUTE-SANITIZER
+pad_warmup ran torch.Size([128, 16, 256])
+pad_mixed ran torch.Size([2181, 16, 256])
+========= ERROR SUMMARY: 0 errors

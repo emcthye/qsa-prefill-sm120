@@ -1,0 +1,19 @@
+{"case": "n_1", "pass": true, "rel_l2": 0.00247, "atol_needed": 9e-05}
+{"case": "n_2", "pass": true, "rel_l2": 0.00244, "atol_needed": 9e-05}
+{"case": "n_7", "pass": true, "rel_l2": 0.00239, "atol_needed": 0.0001}
+{"case": "n_127", "pass": true, "rel_l2": 0.00246, "atol_needed": 0.00014}
+{"case": "n_128", "pass": true, "rel_l2": 0.00246, "atol_needed": 0.00014}
+{"case": "n_129", "pass": true, "rel_l2": 0.00254, "atol_needed": 0.00015}
+{"case": "n_1000", "pass": true, "rel_l2": 0.00252, "atol_needed": 0.00018}
+{"case": "n_4097", "pass": true, "rel_l2": 0.00258, "atol_needed": 0.00019}
+{"case": "n_7616", "pass": true, "rel_l2": 0.00257, "atol_needed": 0.00025}
+{"case": "pos0_1", "pass": true, "rel_l2": 0.0, "atol_needed": 0.0}
+{"case": "pos0_7", "pass": true, "rel_l2": 0.00141, "atol_needed": 0.00129}
+{"case": "pos0_129", "pass": true, "rel_l2": 0.00203, "atol_needed": 0.00129}
+{"case": "pos0_1000", "pass": true, "rel_l2": 0.00212, "atol_needed": 0.00129}
+{"case": "two_req_8192", "pass": true, "rel_l2": 0.00234, "atol_needed": 0.00129}
+{"case": "permuted_pages", "pass": true, "rel_l2": 0.00257, "atol_needed": 0.00025}
+{"case": "q_x8", "pass": true, "rel_l2": 0.00073, "atol_needed": 0.00284}
+{"case": "deterministic", "pass": true}
+{"case": "graph_new_sel", "pass": true, "rel_l2": 0.00257}
+{"impl": "stock", "ALL_PASS": true}

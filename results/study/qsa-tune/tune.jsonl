@@ -1,0 +1,128 @@
+{"sample": "d69k", "block_n": 16, "splits": 1, "warps": 1, "pass": true, "rel_l2": 0.00261, "us_median": 7494.7, "us_p10": 7488.5, "us_p90": 7501.8}
+{"sample": "d69k", "block_n": 16, "splits": 1, "warps": 2, "pass": true, "rel_l2": 0.00261, "us_median": 5923.8, "us_p10": 5917.7, "us_p90": 5926.2}
+{"sample": "d69k", "block_n": 16, "splits": 1, "warps": 4, "pass": true, "rel_l2": 0.00261, "us_median": 5631.9, "us_p10": 5625.9, "us_p90": 5639.1}
+{"sample": "d69k", "block_n": 16, "splits": 1, "warps": 8, "pass": true, "rel_l2": 0.00261, "us_median": 6550.0, "us_p10": 6546.4, "us_p90": 6551.7}
+{"sample": "d69k", "block_n": 16, "splits": 2, "warps": 1, "pass": true, "rel_l2": 0.00256, "us_median": 7537.1, "us_p10": 7535.6, "us_p90": 7541.9}
+{"sample": "d69k", "block_n": 16, "splits": 2, "warps": 2, "pass": true, "rel_l2": 0.00256, "us_median": 6461.4, "us_p10": 6447.0, "us_p90": 6508.5}
+{"sample": "d69k", "block_n": 16, "splits": 2, "warps": 4, "pass": true, "rel_l2": 0.00256, "us_median": 5918.6, "us_p10": 5908.4, "us_p90": 5925.0}
+{"sample": "d69k", "block_n": 16, "splits": 2, "warps": 8, "pass": true, "rel_l2": 0.00256, "us_median": 6844.5, "us_p10": 6842.2, "us_p90": 6848.5}
+{"sample": "d69k", "block_n": 16, "splits": 4, "warps": 1, "pass": true, "rel_l2": 0.0025, "us_median": 7961.6, "us_p10": 7958.5, "us_p90": 7963.7}
+{"sample": "d69k", "block_n": 16, "splits": 4, "warps": 2, "pass": true, "rel_l2": 0.0025, "us_median": 6665.2, "us_p10": 6657.0, "us_p90": 6680.6}
+{"sample": "d69k", "block_n": 16, "splits": 4, "warps": 4, "pass": true, "rel_l2": 0.0025, "us_median": 6183.9, "us_p10": 6179.8, "us_p90": 6200.2}
+{"sample": "d69k", "block_n": 16, "splits": 4, "warps": 8, "pass": true, "rel_l2": 0.0025, "us_median": 7107.5, "us_p10": 7105.5, "us_p90": 7111.6}
+{"sample": "d69k", "block_n": 16, "splits": 8, "warps": 1, "pass": true, "rel_l2": 0.00243, "us_median": 8787.0, "us_p10": 8782.8, "us_p90": 8794.1}
+{"sample": "d69k", "block_n": 16, "splits": 8, "warps": 2, "pass": true, "rel_l2": 0.00243, "us_median": 7254.6, "us_p10": 7249.9, "us_p90": 7260.2}
+{"sample": "d69k", "block_n": 16, "splits": 8, "warps": 4, "pass": true, "rel_l2": 0.00243, "us_median": 6792.2, "us_p10": 6789.0, "us_p90": 6797.3}
+{"sample": "d69k", "block_n": 16, "splits": 8, "warps": 8, "pass": true, "rel_l2": 0.00243, "us_median": 7675.0, "us_p10": 7672.8, "us_p90": 7679.0}
+{"sample": "d69k", "block_n": 32, "splits": 1, "warps": 1, "pass": true, "rel_l2": 0.00261, "us_median": 7470.6, "us_p10": 7462.9, "us_p90": 7481.6}
+{"sample": "d69k", "block_n": 32, "splits": 1, "warps": 2, "pass": true, "rel_l2": 0.00261, "us_median": 8730.6, "us_p10": 8712.2, "us_p90": 8815.6}
+{"sample": "d69k", "block_n": 32, "splits": 1, "warps": 4, "pass": true, "rel_l2": 0.00261, "us_median": 6613.6, "us_p10": 6593.5, "us_p90": 6629.4}
+{"sample": "d69k", "block_n": 32, "splits": 1, "warps": 8, "pass": true, "rel_l2": 0.00261, "us_median": 6122.5, "us_p10": 6120.3, "us_p90": 6125.5}
+{"sample": "d69k", "block_n": 32, "splits": 2, "warps": 1, "pass": true, "rel_l2": 0.00257, "us_median": 7445.5, "us_p10": 7442.2, "us_p90": 7453.7}
+{"sample": "d69k", "block_n": 32, "splits": 2, "warps": 2, "pass": true, "rel_l2": 0.00257, "us_median": 9052.5, "us_p10": 9041.9, "us_p90": 9105.4}
+{"sample": "d69k", "block_n": 32, "splits": 2, "warps": 4, "pass": true, "rel_l2": 0.00257, "us_median": 6803.9, "us_p10": 6792.2, "us_p90": 6821.7}
+{"sample": "d69k", "block_n": 32, "splits": 2, "warps": 8, "pass": true, "rel_l2": 0.00257, "us_median": 6433.9, "us_p10": 6431.7, "us_p90": 6438.0}
+{"sample": "d69k", "block_n": 32, "splits": 4, "warps": 1, "pass": true, "rel_l2": 0.00251, "us_median": 7718.4, "us_p10": 7713.6, "us_p90": 7727.1}
+{"sample": "d69k", "block_n": 32, "splits": 4, "warps": 2, "pass": true, "rel_l2": 0.00251, "us_median": 9360.4, "us_p10": 9334.8, "us_p90": 9479.3}
+{"sample": "d69k", "block_n": 32, "splits": 4, "warps": 4, "pass": true, "rel_l2": 0.00251, "us_median": 7158.8, "us_p10": 7156.8, "us_p90": 7162.8}
+{"sample": "d69k", "block_n": 32, "splits": 4, "warps": 8, "pass": true, "rel_l2": 0.00251, "us_median": 6796.3, "us_p10": 6793.2, "us_p90": 6798.4}
+{"sample": "d69k", "block_n": 32, "splits": 8, "warps": 1, "pass": true, "rel_l2": 0.00245, "us_median": 8331.4, "us_p10": 8327.1, "us_p90": 8338.4}
+{"sample": "d69k", "block_n": 32, "splits": 8, "warps": 2, "pass": true, "rel_l2": 0.00245, "us_median": 10035.3, "us_p10": 10026.0, "us_p90": 10043.5}
+{"sample": "d69k", "block_n": 32, "splits": 8, "warps": 4, "pass": true, "rel_l2": 0.00245, "us_median": 7966.9, "us_p10": 7964.6, "us_p90": 7990.3}
+{"sample": "d69k", "block_n": 32, "splits": 8, "warps": 8, "pass": true, "rel_l2": 0.00245, "us_median": 7651.4, "us_p10": 7649.3, "us_p90": 7654.0}
+{"sample": "d69k", "block_n": 64, "splits": 1, "warps": 1, "pass": true, "rel_l2": 0.00262, "us_median": 10845.2, "us_p10": 10843.1, "us_p90": 10847.2}
+{"sample": "d69k", "block_n": 64, "splits": 1, "warps": 2, "pass": true, "rel_l2": 0.00262, "us_median": 8529.9, "us_p10": 8524.9, "us_p90": 8544.3}
+{"sample": "d69k", "block_n": 64, "splits": 1, "warps": 4, "pass": true, "rel_l2": 0.00262, "us_median": 9238.0, "us_p10": 9216.1, "us_p90": 9263.0}
+{"sample": "d69k", "block_n": 64, "splits": 1, "warps": 8, "pass": true, "rel_l2": 0.00262, "us_median": 8197.6, "us_p10": 8187.9, "us_p90": 8216.6}
+{"sample": "d69k", "block_n": 64, "splits": 2, "warps": 1, "pass": true, "rel_l2": 0.00257, "us_median": 10722.3, "us_p10": 10720.2, "us_p90": 10725.4}
+{"sample": "d69k", "block_n": 64, "splits": 2, "warps": 2, "pass": true, "rel_l2": 0.00257, "us_median": 8804.8, "us_p10": 8800.3, "us_p90": 8811.6}
+{"sample": "d69k", "block_n": 64, "splits": 2, "warps": 4, "pass": true, "rel_l2": 0.00257, "us_median": 9744.3, "us_p10": 9731.0, "us_p90": 9757.8}
+{"sample": "d69k", "block_n": 64, "splits": 2, "warps": 8, "pass": true, "rel_l2": 0.00257, "us_median": 7849.5, "us_p10": 7836.7, "us_p90": 7867.2}
+{"sample": "d69k", "block_n": 64, "splits": 4, "warps": 1, "pass": true, "rel_l2": 0.00253, "us_median": 11426.8, "us_p10": 11424.7, "us_p90": 11429.0}
+{"sample": "d69k", "block_n": 64, "splits": 4, "warps": 2, "pass": true, "rel_l2": 0.00253, "us_median": 9402.4, "us_p10": 9395.2, "us_p90": 9407.5}
+{"sample": "d69k", "block_n": 64, "splits": 4, "warps": 4, "pass": true, "rel_l2": 0.00253, "us_median": 10163.7, "us_p10": 10143.8, "us_p90": 10183.6}
+{"sample": "d69k", "block_n": 64, "splits": 4, "warps": 8, "pass": true, "rel_l2": 0.00253, "us_median": 8310.8, "us_p10": 8300.5, "us_p90": 8325.1}
+{"sample": "d69k", "block_n": 64, "splits": 8, "warps": 1, "pass": true, "rel_l2": 0.00247, "us_median": 12878.9, "us_p10": 12876.8, "us_p90": 12881.7}
+{"sample": "d69k", "block_n": 64, "splits": 8, "warps": 2, "pass": true, "rel_l2": 0.00247, "us_median": 10520.6, "us_p10": 10516.5, "us_p90": 10524.7}
+{"sample": "d69k", "block_n": 64, "splits": 8, "warps": 4, "pass": true, "rel_l2": 0.00247, "us_median": 11277.8, "us_p10": 11274.3, "us_p90": 11281.7}
+{"sample": "d69k", "block_n": 64, "splits": 8, "warps": 8, "pass": true, "rel_l2": 0.00247, "us_median": 9530.7, "us_p10": 9529.3, "us_p90": 9535.4}
+{"sample": "d69k", "block_n": 128, "splits": 1, "warps": 1, "error": "out of resource: shared memory, Required: 135680, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 1, "warps": 2, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 1, "warps": 4, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 1, "warps": 8, "error": "out of resource: shared memory, Required: 138240, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 2, "warps": 1, "error": "out of resource: shared memory, Required: 135680, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 2, "warps": 2, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 2, "warps": 4, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 2, "warps": 8, "error": "out of resource: shared memory, Required: 138240, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 4, "warps": 1, "error": "out of resource: shared memory, Required: 135680, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 4, "warps": 2, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 4, "warps": 4, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 4, "warps": 8, "error": "out of resource: shared memory, Required: 138240, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 8, "warps": 1, "error": "out of resource: shared memory, Required: 135680, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 8, "warps": 2, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 8, "warps": 4, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d69k", "block_n": 128, "splits": 8, "warps": 8, "error": "out of resource: shared memory, Required: 138240, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 16, "splits": 1, "warps": 1, "pass": true, "rel_l2": 0.00235, "us_median": 6378.5, "us_p10": 6374.4, "us_p90": 6382.5}
+{"sample": "d0k", "block_n": 16, "splits": 1, "warps": 2, "pass": true, "rel_l2": 0.00235, "us_median": 5062.6, "us_p10": 5056.5, "us_p90": 5071.9}
+{"sample": "d0k", "block_n": 16, "splits": 1, "warps": 4, "pass": true, "rel_l2": 0.00235, "us_median": 4845.5, "us_p10": 4837.4, "us_p90": 4849.7}
+{"sample": "d0k", "block_n": 16, "splits": 1, "warps": 8, "pass": true, "rel_l2": 0.00235, "us_median": 5645.3, "us_p10": 5643.3, "us_p90": 5649.4}
+{"sample": "d0k", "block_n": 16, "splits": 2, "warps": 1, "pass": true, "rel_l2": 0.00229, "us_median": 6460.4, "us_p10": 6457.3, "us_p90": 6465.5}
+{"sample": "d0k", "block_n": 16, "splits": 2, "warps": 2, "pass": true, "rel_l2": 0.00229, "us_median": 5508.9, "us_p10": 5499.9, "us_p90": 5526.4}
+{"sample": "d0k", "block_n": 16, "splits": 2, "warps": 4, "pass": true, "rel_l2": 0.00229, "us_median": 5061.0, "us_p10": 5057.5, "us_p90": 5071.9}
+{"sample": "d0k", "block_n": 16, "splits": 2, "warps": 8, "pass": true, "rel_l2": 0.00229, "us_median": 5932.0, "us_p10": 5930.0, "us_p90": 5937.0}
+{"sample": "d0k", "block_n": 16, "splits": 4, "warps": 1, "pass": true, "rel_l2": 0.00224, "us_median": 6877.7, "us_p10": 6876.1, "us_p90": 6881.5}
+{"sample": "d0k", "block_n": 16, "splits": 4, "warps": 2, "pass": true, "rel_l2": 0.00224, "us_median": 5686.8, "us_p10": 5684.2, "us_p90": 5692.4}
+{"sample": "d0k", "block_n": 16, "splits": 4, "warps": 4, "pass": true, "rel_l2": 0.00224, "us_median": 5301.7, "us_p10": 5300.2, "us_p90": 5306.6}
+{"sample": "d0k", "block_n": 16, "splits": 4, "warps": 8, "pass": true, "rel_l2": 0.00224, "us_median": 6191.0, "us_p10": 6188.0, "us_p90": 6193.2}
+{"sample": "d0k", "block_n": 16, "splits": 8, "warps": 1, "pass": true, "rel_l2": 0.00218, "us_median": 7642.1, "us_p10": 7640.0, "us_p90": 7645.2}
+{"sample": "d0k", "block_n": 16, "splits": 8, "warps": 2, "pass": true, "rel_l2": 0.00218, "us_median": 6202.8, "us_p10": 6200.3, "us_p90": 6204.6}
+{"sample": "d0k", "block_n": 16, "splits": 8, "warps": 4, "pass": true, "rel_l2": 0.00218, "us_median": 5838.3, "us_p10": 5836.8, "us_p90": 5843.9}
+{"sample": "d0k", "block_n": 16, "splits": 8, "warps": 8, "pass": true, "rel_l2": 0.00218, "us_median": 6735.3, "us_p10": 6733.9, "us_p90": 6738.0}
+{"sample": "d0k", "block_n": 32, "splits": 1, "warps": 1, "pass": true, "rel_l2": 0.00236, "us_median": 6267.9, "us_p10": 6262.6, "us_p90": 6276.1}
+{"sample": "d0k", "block_n": 32, "splits": 1, "warps": 2, "pass": true, "rel_l2": 0.00236, "us_median": 7353.4, "us_p10": 7335.0, "us_p90": 7381.9}
+{"sample": "d0k", "block_n": 32, "splits": 1, "warps": 4, "pass": true, "rel_l2": 0.00236, "us_median": 5536.0, "us_p10": 5528.6, "us_p90": 5548.2}
+{"sample": "d0k", "block_n": 32, "splits": 1, "warps": 8, "pass": true, "rel_l2": 0.00236, "us_median": 5277.8, "us_p10": 5276.4, "us_p90": 5280.8}
+{"sample": "d0k", "block_n": 32, "splits": 2, "warps": 1, "pass": true, "rel_l2": 0.00232, "us_median": 6319.1, "us_p10": 6314.1, "us_p90": 6325.2}
+{"sample": "d0k", "block_n": 32, "splits": 2, "warps": 2, "pass": true, "rel_l2": 0.00232, "us_median": 7596.4, "us_p10": 7580.6, "us_p90": 7622.6}
+{"sample": "d0k", "block_n": 32, "splits": 2, "warps": 4, "pass": true, "rel_l2": 0.00232, "us_median": 5831.2, "us_p10": 5824.6, "us_p90": 5841.9}
+{"sample": "d0k", "block_n": 32, "splits": 2, "warps": 8, "pass": true, "rel_l2": 0.00232, "us_median": 5558.8, "us_p10": 5556.2, "us_p90": 5561.3}
+{"sample": "d0k", "block_n": 32, "splits": 4, "warps": 1, "pass": true, "rel_l2": 0.00227, "us_median": 6602.1, "us_p10": 6597.6, "us_p90": 6608.0}
+{"sample": "d0k", "block_n": 32, "splits": 4, "warps": 2, "pass": true, "rel_l2": 0.00227, "us_median": 7867.4, "us_p10": 7852.1, "us_p90": 7878.6}
+{"sample": "d0k", "block_n": 32, "splits": 4, "warps": 4, "pass": true, "rel_l2": 0.00227, "us_median": 6177.2, "us_p10": 6175.6, "us_p90": 6181.9}
+{"sample": "d0k", "block_n": 32, "splits": 4, "warps": 8, "pass": true, "rel_l2": 0.00227, "us_median": 5897.2, "us_p10": 5896.2, "us_p90": 5899.4}
+{"sample": "d0k", "block_n": 32, "splits": 8, "warps": 1, "pass": true, "rel_l2": 0.00223, "us_median": 7214.4, "us_p10": 7208.9, "us_p90": 7222.1}
+{"sample": "d0k", "block_n": 32, "splits": 8, "warps": 2, "pass": true, "rel_l2": 0.00223, "us_median": 8621.5, "us_p10": 8612.1, "us_p90": 8627.9}
+{"sample": "d0k", "block_n": 32, "splits": 8, "warps": 4, "pass": true, "rel_l2": 0.00223, "us_median": 6900.7, "us_p10": 6898.7, "us_p90": 6903.8}
+{"sample": "d0k", "block_n": 32, "splits": 8, "warps": 8, "pass": true, "rel_l2": 0.00223, "us_median": 6626.3, "us_p10": 6624.1, "us_p90": 6627.4}
+{"sample": "d0k", "block_n": 64, "splits": 1, "warps": 1, "pass": true, "rel_l2": 0.00237, "us_median": 9262.7, "us_p10": 9259.0, "us_p90": 9267.4}
+{"sample": "d0k", "block_n": 64, "splits": 1, "warps": 2, "pass": true, "rel_l2": 0.00237, "us_median": 7398.4, "us_p10": 7392.3, "us_p90": 7405.6}
+{"sample": "d0k", "block_n": 64, "splits": 1, "warps": 4, "pass": true, "rel_l2": 0.00237, "us_median": 7890.5, "us_p10": 7872.5, "us_p90": 7904.2}
+{"sample": "d0k", "block_n": 64, "splits": 1, "warps": 8, "pass": true, "rel_l2": 0.00237, "us_median": 7027.7, "us_p10": 7024.6, "us_p90": 7034.0}
+{"sample": "d0k", "block_n": 64, "splits": 2, "warps": 1, "pass": true, "rel_l2": 0.00234, "us_median": 9309.0, "us_p10": 9308.1, "us_p90": 9312.2}
+{"sample": "d0k", "block_n": 64, "splits": 2, "warps": 2, "pass": true, "rel_l2": 0.00234, "us_median": 7649.8, "us_p10": 7643.1, "us_p90": 7656.4}
+{"sample": "d0k", "block_n": 64, "splits": 2, "warps": 4, "pass": true, "rel_l2": 0.00234, "us_median": 8253.3, "us_p10": 8238.0, "us_p90": 8281.1}
+{"sample": "d0k", "block_n": 64, "splits": 2, "warps": 8, "pass": true, "rel_l2": 0.00234, "us_median": 6695.0, "us_p10": 6690.8, "us_p90": 6702.0}
+{"sample": "d0k", "block_n": 64, "splits": 4, "warps": 1, "pass": true, "rel_l2": 0.00231, "us_median": 9974.2, "us_p10": 9971.8, "us_p90": 9975.8}
+{"sample": "d0k", "block_n": 64, "splits": 4, "warps": 2, "pass": true, "rel_l2": 0.00231, "us_median": 8168.9, "us_p10": 8166.5, "us_p90": 8173.5}
+{"sample": "d0k", "block_n": 64, "splits": 4, "warps": 4, "pass": true, "rel_l2": 0.00231, "us_median": 8739.0, "us_p10": 8733.7, "us_p90": 8761.3}
+{"sample": "d0k", "block_n": 64, "splits": 4, "warps": 8, "pass": true, "rel_l2": 0.00231, "us_median": 7199.6, "us_p10": 7193.7, "us_p90": 7206.8}
+{"sample": "d0k", "block_n": 64, "splits": 8, "warps": 1, "pass": true, "rel_l2": 0.00228, "us_median": 11340.8, "us_p10": 11338.7, "us_p90": 11344.0}
+{"sample": "d0k", "block_n": 64, "splits": 8, "warps": 2, "pass": true, "rel_l2": 0.00228, "us_median": 9206.7, "us_p10": 9203.7, "us_p90": 9209.8}
+{"sample": "d0k", "block_n": 64, "splits": 8, "warps": 4, "pass": true, "rel_l2": 0.00228, "us_median": 9925.6, "us_p10": 9918.6, "us_p90": 9937.9}
+{"sample": "d0k", "block_n": 64, "splits": 8, "warps": 8, "pass": true, "rel_l2": 0.00228, "us_median": 8316.9, "us_p10": 8314.8, "us_p90": 8321.0}
+{"sample": "d0k", "block_n": 128, "splits": 1, "warps": 1, "error": "out of resource: shared memory, Required: 135680, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 1, "warps": 2, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 1, "warps": 4, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 1, "warps": 8, "error": "out of resource: shared memory, Required: 138240, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 2, "warps": 1, "error": "out of resource: shared memory, Required: 135680, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 2, "warps": 2, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 2, "warps": 4, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 2, "warps": 8, "error": "out of resource: shared memory, Required: 138240, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 4, "warps": 1, "error": "out of resource: shared memory, Required: 135680, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 4, "warps": 2, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 4, "warps": 4, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 4, "warps": 8, "error": "out of resource: shared memory, Required: 138240, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 8, "warps": 1, "error": "out of resource: shared memory, Required: 135680, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 8, "warps": 2, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 8, "warps": 4, "error": "out of resource: shared memory, Required: 137216, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}
+{"sample": "d0k", "block_n": 128, "splits": 8, "warps": 8, "error": "out of resource: shared memory, Required: 138240, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."}

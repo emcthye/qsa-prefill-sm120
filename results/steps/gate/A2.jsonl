@@ -1,0 +1,19 @@
+{"case": "n_1", "pass": true, "rel_l2": 0.00274, "atol_needed": 0.0001}
+{"case": "n_2", "pass": true, "rel_l2": 0.00278, "atol_needed": 0.00014}
+{"case": "n_7", "pass": true, "rel_l2": 0.00273, "atol_needed": 0.00014}
+{"case": "n_127", "pass": true, "rel_l2": 0.00263, "atol_needed": 0.00015}
+{"case": "n_128", "pass": true, "rel_l2": 0.00263, "atol_needed": 0.00015}
+{"case": "n_129", "pass": true, "rel_l2": 0.00263, "atol_needed": 0.00015}
+{"case": "n_1000", "pass": true, "rel_l2": 0.00263, "atol_needed": 0.00018}
+{"case": "n_4097", "pass": true, "rel_l2": 0.00262, "atol_needed": 0.00018}
+{"case": "n_7616", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.00022}
+{"case": "pos0_1", "pass": true, "rel_l2": 0.0, "atol_needed": 0.0}
+{"case": "pos0_7", "pass": true, "rel_l2": 0.00141, "atol_needed": 0.00129}
+{"case": "pos0_129", "pass": true, "rel_l2": 0.00199, "atol_needed": 0.00129}
+{"case": "pos0_1000", "pass": true, "rel_l2": 0.00218, "atol_needed": 0.00129}
+{"case": "two_req_8192", "pass": true, "rel_l2": 0.00235, "atol_needed": 0.00129}
+{"case": "permuted_pages", "pass": true, "rel_l2": 0.00261, "atol_needed": 0.00022}
+{"case": "q_x8", "pass": true, "rel_l2": 0.00089, "atol_needed": 0.00284}
+{"case": "deterministic", "pass": true}
+{"case": "graph_new_sel", "pass": true, "rel_l2": 0.00261}
+{"impl": "file:kernels/cute_dsl/A2_qsa_cpasync_ring.py", "ALL_PASS": true}
